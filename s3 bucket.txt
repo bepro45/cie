@@ -1,0 +1,26 @@
+1. Open AWS Management Console and search for S3.
+2. Select S3 – Scalable Storage in the Cloud.
+3. Click Create bucket.
+4. Enter a unique bucket name (e.g., nhce-cloud-storage-2026).
+5. Keep the default Object Ownership setting.
+6. Unblock all public access and accept the acknowledgement.
+7. Keep Bucket Versioning disabled.
+8. Review the settings and click Create bucket.
+9. Open the newly created bucket.
+10. Click Upload.
+11. Click Add files and select index.html and style.css from your computer.
+12. Click Upload and wait for completion.
+13. Open the Properties tab.
+14. Scroll down to Static website hosting and click Edit.
+15. Select Enable.
+16. Enter index.html as the Index document and save changes.
+17. Open the Objects tab.
+18. Select index.html and style.css.
+19. Click Actions and select Make public using ACL.
+20. Open the Properties tab and scroll to Static website hosting.
+21. Click the Bucket website endpoint URL to access the hosted website.
+22. To delete the bucket, first delete all objects inside it.
+23. Return to the S3 bucket list and select your bucket.
+24. Click Delete.
+25. Enter the bucket name for confirmation.
+26. Click Delete bucket.
