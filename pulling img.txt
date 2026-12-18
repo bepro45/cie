@@ -1,0 +1,3 @@
+Docker pulling an img--
+Docker hub-> login-> explore with dckr hub-> search oracle java->tikivn-> copy docker pull ...
+Docker images-> docker run -it myjava (img blue clr copy paste) bash-> then root will come-> hello.java -> java code...javac hello.java-> java hello 

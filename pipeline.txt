@@ -1,0 +1,6 @@
+---PIPELINE--
+Push java app to githb in vs code
+JENKINS-> new item-> name-> pipeline->ok
+Pipeline script->hello world->stage1- checkout-> steps->pipeline syntax-> checkout from vc-> repo url->main/master check-> generate-> copy-> in steps1 paste
+stage(compile):bat--javac hello.java....same process
+Save->apply build now

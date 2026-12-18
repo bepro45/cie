@@ -1,0 +1,14 @@
+Html publish
+Vic-> index.html, style.css->push to gthb 
+git init
+cd ~/IdeaProjects/JavaMavenApp
+git init
+git config --global user.name "YourGitHubUsername"
+git config --global user.email "youremail@gmail.com"
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/JavaMavenApp.git
+git push -u origin main
+Pushed to GitHub----
+Jenkins-> name-> freestyle-> check plugin HTML PUBLISH install-> scroll down-> GitHub url(index &style)-> url paste-> main/master match ->post build act->publish htmlrep->html dir to archive-> . -> apply and save-build now

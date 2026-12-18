@@ -1,0 +1,10 @@
+
+Dckr dustup open-> cmd-> mkdir folder-name-> cd folder-name-> code .
+Inside folder-> index.html and Dockerfile
+Dockerfile-> from nginx 
+Copy index.html /usr/share/nginx/html/index.html
+Expose 80
+docker build -t folder-name .
+Docker images
+docker run -d -p 8080:80 --name myweb folder-name:latest
+Run---localhost:8080

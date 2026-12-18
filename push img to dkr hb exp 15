@@ -1,0 +1,15 @@
+
+Dckr dustup open-> cmd-> mkdir folder-name-> cd folder-name-> code .
+Inside folder-> index.html and Dockerfile
+Dockerfile-> from nginx 
+Copy index.html /usr/share/nginx/html/index.html
+Expose 80
+docker build -t folder-name .
+Docker images
+docker run -d -p 8080:80 --name myweb folder-name:latest
+Docker hub-> login-> go to hub
+Cmd-> docker login-> successful
+Docker tag file-name username/file-name
+Docker push username/file-name
+
+Explore with docker->go to hub -> you will find pushed images into docker hub
