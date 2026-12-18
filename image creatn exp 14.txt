@@ -1,4 +1,4 @@
-
+img creation -14----
 Dckr dustup open-> cmd-> mkdir folder-name-> cd folder-name-> code .
 Inside folder-> index.html and Dockerfile
 Dockerfile-> from nginx 
